@@ -1,0 +1,12 @@
+{
+    "name": "Corporate Banking Theme",
+    "dataColors": [
+        "#0B3C5D",
+        "#1D70B8",
+        "#6BAED6",
+        "#9ECAE1"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#0B3C5D",
+    "tableAccent": "#1D70B8"
+}
